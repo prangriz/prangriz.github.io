@@ -46,7 +46,21 @@ a:focus-visible {
 }
 
 header.site-header {
+  display: flex;
+  align-items: center;
   margin-bottom: 2.5rem;
+}
+
+header.site-header .identity {
+  min-width: 0;
+}
+
+header.site-header h1.name {
+  margin: 0 0 0.2rem;
+}
+
+header.site-header p.role {
+  margin: 0;
 }
 
 nav.top-nav {
@@ -111,19 +125,13 @@ h2.section-title {
 }
 
 img.portrait {
-  float: right;
-  width: 150px;
-  height: 150px;
+  flex-shrink: 0;
+  width: 110px;
+  height: 110px;
   object-fit: cover;
   object-position: 50% 30%;
   border-radius: 4px;
-  margin: 0.3rem 0 0.8rem 1.75rem;
-}
-
-#about::after {
-  content: "";
-  display: block;
-  clear: both;
+  margin-right: 1.4rem;
 }
 
 .contact-line {
@@ -279,7 +287,7 @@ footer.site-footer {
 }
 
 @media (max-width: 480px) {
-  img.portrait { float: none; display: block; margin: 0 0 1.25rem 0; width: 130px; height: 130px; }
+  img.portrait { width: 84px; height: 84px; margin-right: 1rem; }
   body { font-size: 17px; }
   .wrap { padding: 3rem 1.25rem 4rem; }
   ul.news-list li { grid-template-columns: 5.2em 1fr; gap: 0.6rem; }
