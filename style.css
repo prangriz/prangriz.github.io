@@ -52,25 +52,25 @@ header.site-header {
 nav.top-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.35rem 1.1rem;
-  font-family: var(--mono);
-  font-size: 0.82rem;
-  letter-spacing: 0.02em;
-  margin-bottom: 2.75rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  margin-bottom: 2.5rem;
 }
 
 nav.top-nav a {
   border-bottom: none;
-  color: var(--ink-soft);
+  color: var(--accent);
+  margin-right: 1.6rem;
 }
 
-nav.top-nav a:hover, nav.top-nav a.current {
-  color: var(--accent);
+nav.top-nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 nav.top-nav a.current {
-  text-decoration: underline;
-  text-underline-offset: 3px;
+  color: var(--ink);
+  font-weight: 700;
 }
 
 h1.name {
